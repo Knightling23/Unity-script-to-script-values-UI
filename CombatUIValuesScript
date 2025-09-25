@@ -1,0 +1,207 @@
+using System.Collections.Generic;
+using System.Linq;
+using UnityEngine;
+using UnityEngine.EventSystems;
+using UnityEngine.UI;
+using System.Text;
+using System.Text.RegularExpressions;
+using TMPro;
+using System;
+
+public class CombatUIValuesScript : MonoBehaviour
+{
+    /* 
+     the purpose of this script is to accept a series of parameters preferably from another script 
+    or inserted by the user and then insert those paraemters values into the gambojects mentioned below. 
+    these new values will then be presented towards the UI for the game that it will be presented for. 
+    Thus the purpose is to take values from one script and have those values be used in this one to display them to Front facing UI for the player.
+     
+     */
+
+
+    // Start is called before the first frame update
+
+    public GameObject popupUI;
+    public GameObject station1;
+    public GameObject station2;
+    public GameObject station3;
+    public GameObject station4;
+    public GameObject station5;
+    public GameObject station6;
+    public GameObject station7;
+    public GameObject station8;
+    public GameObject station9;
+
+
+    public TextMeshProUGUI cardtitle;//these are the values that will receive fromt he parameters and contain the game objects for the text, images and so on for the UI.
+    public TextMeshProUGUI cardabilty;
+    public TextMeshProUGUI abiltydesc;
+    public Image actionIconImage;
+
+    public TextMeshProUGUI[] ATTmod1;
+    public TextMeshProUGUI[] DEFmod1;
+    public TextMeshProUGUI[] RNDmod1;
+
+   
+    
+
+    void Start()
+    {
+
+        transferdata(*, *, *,*, *, *, *);//calls transferdata
+
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        
+    }
+
+    public void transferdata(TMP_Text textcard, Image cardicon,TMP_Text abilitycards, TMP_Text[] leftarray, TMP_Text[] rightarray, TMP_Text[] rndarray, TMP_Text abilitydescUI)
+    {
+       
+
+        popupUI.SetActive(true);
+
+        if (station1.activeInHierarchy)
+        {
+
+            cardtitle.text = textcard.text;
+            cardabilty.text = abilitycards.text;
+          //  abiltydesc.text = abilitydescUI.text;
+            actionIconImage.sprite = cardicon.sprite;
+
+            for (int i = 0; i < leftarray.Length; i++)
+            {
+                ATTmod1[i].text = leftarray[i].text;
+                DEFmod1[i].text = rightarray[i].text;
+                RNDmod1[i].text = rndarray[i].text;
+            }
+
+
+        }
+        if (station2.activeInHierarchy)
+        {
+
+            cardtitle.text = textcard.text;
+            cardabilty.text = abilitycards.text;
+            actionIconImage.sprite = cardicon.sprite;
+
+            for (int i = 0; i < leftarray.Length; i++)
+            {
+                ATTmod1[i].text = leftarray[i].text;
+                DEFmod1[i].text = rightarray[i].text;
+                RNDmod1[i].text = rndarray[i].text;
+            }
+
+
+        }
+        if (station3.activeInHierarchy)
+        {
+
+            cardtitle.text = textcard.text;
+            cardabilty.text = abilitycards.text;
+            actionIconImage.sprite = cardicon.sprite;
+
+            for (int i = 0; i < leftarray.Length; i++)
+            {
+                ATTmod1[i].text = leftarray[i].text;
+                DEFmod1[i].text = rightarray[i].text;
+                RNDmod1[i].text = rndarray[i].text;
+            }
+
+
+        }
+        if (station4.activeInHierarchy)
+        {
+
+            cardtitle.text = textcard.text;
+            cardabilty.text = abilitycards.text;
+            actionIconImage.sprite = cardicon.sprite;
+
+            for (int i = 0; i < leftarray.Length; i++)
+            {
+                ATTmod1[i].text = leftarray[i].text;
+                DEFmod1[i].text = rightarray[i].text;
+                RNDmod1[i].text = rndarray[i].text;
+            }
+
+
+        }
+        if (station5.activeInHierarchy)
+        {
+            cardtitle.text = textcard.text;
+            cardabilty.text = abilitycards.text;
+            actionIconImage.sprite = cardicon.sprite;
+
+            for (int i = 0; i < leftarray.Length; i++)
+            {
+                ATTmod1[i].text = leftarray[i].text;
+                DEFmod1[i].text = rightarray[i].text;
+                RNDmod1[i].text = rndarray[i].text;
+            }
+
+        }
+        if (station6.activeInHierarchy)
+        {
+            cardtitle.text = textcard.text;
+            cardabilty.text = abilitycards.text;
+            actionIconImage.sprite = cardicon.sprite;
+
+            for (int i = 0; i < leftarray.Length; i++)
+            {
+                ATTmod1[i].text = leftarray[i].text;
+                DEFmod1[i].text = rightarray[i].text;
+                RNDmod1[i].text = rndarray[i].text;
+            }
+
+        }
+        if (station7.activeInHierarchy)
+        {
+
+            cardtitle.text = textcard.text;
+            cardabilty.text = abilitycards.text;
+            actionIconImage.sprite = cardicon.sprite;
+
+            for (int i = 0; i < leftarray.Length; i++)
+            {
+                ATTmod1[i].text = leftarray[i].text;
+                DEFmod1[i].text = rightarray[i].text;
+                RNDmod1[i].text = rndarray[i].text;
+            }
+
+        }
+        if (station8.activeInHierarchy)
+        {
+
+            cardtitle.text = textcard.text;
+            cardabilty.text = abilitycards.text;
+            actionIconImage.sprite = cardicon.sprite;
+
+            for (int i = 0; i < leftarray.Length; i++)
+            {
+                ATTmod1[i].text = leftarray[i].text;
+                DEFmod1[i].text = rightarray[i].text;
+                RNDmod1[i].text = rndarray[i].text;
+            }
+
+
+        }
+        if (station9.activeInHierarchy)
+        {
+            cardtitle.text = textcard.text;
+            cardabilty.text = abilitycards.text;
+            actionIconImage.sprite = cardicon.sprite;
+
+            for (int i = 0; i < leftarray.Length; i++)
+            {
+                ATTmod1[i].text = leftarray[i].text;
+                DEFmod1[i].text = rightarray[i].text;
+                RNDmod1[i].text = rndarray[i].text;
+            }
+
+        }
+
+    }
+}
